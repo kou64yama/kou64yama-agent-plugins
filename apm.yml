@@ -22,6 +22,12 @@ marketplace:
       version: 1.0.0
       category: Productivity
 
+    - name: emacs
+      source: ./plugins/emacs
+      description: Operate Emacs sessions using emacsclient.
+      version: 1.0.0
+      category: Productivity
+
     - name: explain-artifacts
       source: ./plugins/explain-artifacts
       description: Explain artifacts in a self-contained HTML page.

@@ -15,6 +15,12 @@
       "source": "./plugins/conventional-commits"
     },
     {
+      "name": "emacs",
+      "description": "Operate Emacs sessions using emacsclient.",
+      "version": "1.0.0",
+      "source": "./plugins/emacs"
+    },
+    {
       "name": "explain-artifacts",
       "description": "Explain artifacts in a self-contained HTML page.",
       "version": "1.0.0",

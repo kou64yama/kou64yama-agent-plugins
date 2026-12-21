@@ -9,6 +9,7 @@ versions are managed independently.
 | Plugin                                                  | Description                                                                           |
 | ------------------------------------------------------- | ------------------------------------------------------------------------------------- |
 | [`conventional-commits`](plugins/conventional-commits/) | Write and review Conventional Commits messages.                                       |
+| [`emacs`](plugins/emacs/)                               | Operate Emacs sessions using emacsclient.                                             |
 | [`explain-artifacts`](plugins/explain-artifacts/)       | Explain artifacts in a self-contained HTML page.                                      |
 | [`github-workflows`](plugins/github-workflows/)         | Create issues and pull requests and merge pull requests using repository conventions. |
 | [`review`](plugins/review/)                             | Coordinate independent reviews and format pull request review comments.               |
