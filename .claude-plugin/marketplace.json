@@ -20,27 +20,6 @@
       "source": "./plugins/emacs"
     },
     {
-      "name": "explain-artifacts",
-      "description": "Explain artifacts in a self-contained HTML page.",
-      "version": "1.0.0",
-      "category": "Productivity",
-      "source": "./plugins/explain-artifacts"
-    },
-    {
-      "name": "github-workflows",
-      "description": "Create issues and pull requests and merge pull requests using repository conventions.",
-      "version": "1.0.0",
-      "category": "Productivity",
-      "source": "./plugins/github-workflows"
-    },
-    {
-      "name": "review",
-      "description": "Coordinate independent reviews and format pull request review comments.",
-      "version": "1.0.0",
-      "category": "Productivity",
-      "source": "./plugins/review"
-    },
-    {
       "name": "technical-writing",
       "description": "Write clear technical documentation, improve complex content, address accessibility, and create helpful error messages.",
       "version": "2.1.0",
