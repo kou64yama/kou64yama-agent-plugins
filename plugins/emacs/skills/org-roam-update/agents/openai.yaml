@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org-roam Update'
+  short_description: 'Edit an existing Org-roam node'
+  default_prompt: 'Use $org-roam-update to edit an Org-roam node.'

@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org-roam Find'
+  short_description: 'Find existing Org-roam nodes'
+  default_prompt: 'Use $org-roam-find to search my Org-roam nodes.'

@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org-roam Links'
+  short_description: 'Manage links between Org-roam nodes'
+  default_prompt: 'Use $org-roam-links to manage links between Org-roam nodes.'

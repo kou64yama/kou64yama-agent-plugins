@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org-roam References'
+  short_description: 'Manage references on Org-roam nodes'
+  default_prompt: 'Use $org-roam-refs to update an Org-roam node reference.'

@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org-roam Tags'
+  short_description: 'Add or remove Org-roam node tags'
+  default_prompt: 'Use $org-roam-tags to update tags on an Org-roam node.'

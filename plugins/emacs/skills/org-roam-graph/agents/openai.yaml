@@ -1,0 +1,5 @@
+interface:
+  display_name: 'Org-roam Graph'
+  short_description: 'Explore Org-roam node relationships'
+  default_prompt:
+    'Use $org-roam-graph to explore relationships between my Org-roam nodes.'

@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org Capture'
+  short_description: 'Add tasks and events to Org Agenda'
+  default_prompt: 'Use $org-capture to add a task or event to my Org Agenda.'

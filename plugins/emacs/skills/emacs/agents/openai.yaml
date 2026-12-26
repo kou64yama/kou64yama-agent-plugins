@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Emacs'
+  short_description: 'Operate Emacs using emacsclient'
+  default_prompt: 'Use $emacs to inspect and operate my Emacs session.'
