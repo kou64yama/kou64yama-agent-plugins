@@ -28,27 +28,6 @@ marketplace:
       version: 1.0.0
       category: Productivity
 
-    - name: explain-artifacts
-      source: ./plugins/explain-artifacts
-      description: Explain artifacts in a self-contained HTML page.
-      version: 1.0.0
-      category: Productivity
-
-    - name: github-workflows
-      source: ./plugins/github-workflows
-      description:
-        Create issues and pull requests and merge pull requests using repository
-        conventions.
-      version: 1.0.0
-      category: Productivity
-
-    - name: review
-      source: ./plugins/review
-      description:
-        Coordinate independent reviews and format pull request review comments.
-      version: 1.0.0
-      category: Productivity
-
     - name: technical-writing
       source: ./plugins/technical-writing
       description:
