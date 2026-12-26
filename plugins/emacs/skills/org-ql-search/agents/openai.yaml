@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org QL Search'
+  short_description: 'Search Org entries using org-ql'
+  default_prompt: 'Use $org-ql-search to find matching Org entries.'
