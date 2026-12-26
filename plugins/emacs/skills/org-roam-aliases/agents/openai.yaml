@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org-roam Aliases'
+  short_description: 'Manage aliases on Org-roam nodes'
+  default_prompt: 'Use $org-roam-aliases to update an Org-roam node alias.'
