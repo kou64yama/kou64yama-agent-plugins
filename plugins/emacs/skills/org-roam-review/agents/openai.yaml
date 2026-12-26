@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org-roam Review'
+  short_description: 'Review Org-roam nodes and links'
+  default_prompt: 'Use $org-roam-review to review my Org-roam knowledge base.'
