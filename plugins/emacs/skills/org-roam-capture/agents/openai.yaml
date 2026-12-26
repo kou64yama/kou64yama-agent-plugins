@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org-roam Capture'
+  short_description: 'Create Org-roam nodes with capture'
+  default_prompt: 'Use $org-roam-capture to create an Org-roam node.'
