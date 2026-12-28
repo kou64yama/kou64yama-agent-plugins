@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rss",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Discover and inspect RSS, Atom, and JSON feeds."
 }
