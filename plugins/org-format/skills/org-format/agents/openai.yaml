@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Org Format'
+  short_description: 'Write and check Org mode document syntax'
+  default_prompt: 'Use $org-format to format this Org document.'

@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Himalaya'
+  short_description: 'Manage email with Himalaya'
+  default_prompt: 'Use $himalaya to help manage my email.'

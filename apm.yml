@@ -41,3 +41,21 @@ marketplace:
       description: Translation, proofreading, and multilingual reply workflows.
       version: 1.0.0
       category: Productivity
+
+    - name: org-format
+      source: ./plugins/org-format
+      description: Write and check Org mode document syntax.
+      version: 0.1.0
+      category: Productivity
+
+    - name: himalaya
+      source: ./plugins/himalaya
+      description: Find, read, and manage email with Himalaya.
+      version: 0.1.0
+      category: Productivity
+
+    - name: rss
+      source: ./plugins/rss
+      description: Discover and inspect RSS, Atom, and JSON feeds.
+      version: 0.1.0
+      category: Productivity

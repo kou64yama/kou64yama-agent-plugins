@@ -31,6 +31,24 @@
       "description": "Translation, proofreading, and multilingual reply workflows.",
       "version": "1.0.0",
       "source": "./plugins/translation"
+    },
+    {
+      "name": "org-format",
+      "description": "Write and check Org mode document syntax.",
+      "version": "0.1.0",
+      "source": "./plugins/org-format"
+    },
+    {
+      "name": "himalaya",
+      "description": "Find, read, and manage email with Himalaya.",
+      "version": "0.1.0",
+      "source": "./plugins/himalaya"
+    },
+    {
+      "name": "rss",
+      "description": "Discover and inspect RSS, Atom, and JSON feeds.",
+      "version": "0.1.0",
+      "source": "./plugins/rss"
     }
   ]
 }
