@@ -8,49 +8,49 @@
     {
       "name": "conventional-commits",
       "description": "Write and review Conventional Commits messages.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Productivity",
       "source": "./plugins/conventional-commits"
     },
     {
       "name": "emacs",
       "description": "Operate Emacs sessions using emacsclient.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Productivity",
       "source": "./plugins/emacs"
     },
     {
       "name": "technical-writing",
       "description": "Write clear technical documentation, improve complex content, address accessibility, and create helpful error messages.",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "category": "Productivity",
       "source": "./plugins/technical-writing"
     },
     {
       "name": "translation",
       "description": "Translation, proofreading, and multilingual reply workflows.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Productivity",
       "source": "./plugins/translation"
     },
     {
       "name": "org-format",
       "description": "Write and check Org mode document syntax.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "Productivity",
       "source": "./plugins/org-format"
     },
     {
       "name": "himalaya",
       "description": "Find, read, and manage email with Himalaya.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "Productivity",
       "source": "./plugins/himalaya"
     },
     {
       "name": "rss",
       "description": "Discover and inspect RSS, Atom, and JSON feeds.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "Productivity",
       "source": "./plugins/rss"
     }

@@ -19,13 +19,13 @@ marketplace:
     - name: conventional-commits
       source: ./plugins/conventional-commits
       description: Write and review Conventional Commits messages.
-      version: 1.0.0
+      version: 1.0.1
       category: Productivity
 
     - name: emacs
       source: ./plugins/emacs
       description: Operate Emacs sessions using emacsclient.
-      version: 1.0.0
+      version: 1.0.1
       category: Productivity
 
     - name: technical-writing
@@ -33,29 +33,29 @@ marketplace:
       description:
         Write clear technical documentation, improve complex content, address
         accessibility, and create helpful error messages.
-      version: 2.1.0
+      version: 2.1.1
       category: Productivity
 
     - name: translation
       source: ./plugins/translation
       description: Translation, proofreading, and multilingual reply workflows.
-      version: 1.0.0
+      version: 1.0.1
       category: Productivity
 
     - name: org-format
       source: ./plugins/org-format
       description: Write and check Org mode document syntax.
-      version: 0.1.0
+      version: 0.1.1
       category: Productivity
 
     - name: himalaya
       source: ./plugins/himalaya
       description: Find, read, and manage email with Himalaya.
-      version: 0.1.0
+      version: 0.1.1
       category: Productivity
 
     - name: rss
       source: ./plugins/rss
       description: Discover and inspect RSS, Atom, and JSON feeds.
-      version: 0.1.0
+      version: 0.1.1
       category: Productivity
