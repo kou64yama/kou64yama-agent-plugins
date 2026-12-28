@@ -35,6 +35,21 @@ for example:
 
 > Use the org-roam-graph skill to show the links and backlinks around my node.
 
+### Load the knowledge graph at the start of a session
+
+To make graph exploration part of each session, add an instruction like this to
+your agent's `AGENTS.md`:
+
+```markdown
+At the start of each session, use the `org-roam-graph` skill to understand the
+structure of the Org-roam knowledge graph. Inspect node titles, tags, links,
+backlinks, and major clusters. When you find knowledge relevant to the current
+task, read the relevant nodes as needed.
+
+If Org-roam or a required skill is unavailable, briefly report this and continue
+the task where possible.
+```
+
 Graph and review results depend on the Org-roam index; unsaved or unindexed
 changes may not be reflected. The skills preserve unrelated unsaved buffer
 changes.
