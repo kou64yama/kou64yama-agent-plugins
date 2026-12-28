@@ -10,6 +10,9 @@ versions are managed independently.
 | ------------------------------------------------------- | ----------------------------------------------------------------------- |
 | [`conventional-commits`](plugins/conventional-commits/) | Write and review Conventional Commits messages.                         |
 | [`emacs`](plugins/emacs/)                               | Operate Emacs sessions using emacsclient.                               |
+| [`org-format`](plugins/org-format/)                     | Write and check Org mode document syntax.                               |
+| [`himalaya`](plugins/himalaya/)                         | Find, read, and manage email with Himalaya.                             |
+| [`rss`](plugins/rss/)                                   | Discover and inspect RSS, Atom, and JSON feeds.                         |
 | [`technical-writing`](plugins/technical-writing/)       | Apply technical writing principles to documentation and error messages. |
 | [`translation`](plugins/translation/)                   | Translation, proofreading, and multilingual reply workflows.            |
 

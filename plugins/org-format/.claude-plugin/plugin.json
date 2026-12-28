@@ -1,0 +1,5 @@
+{
+  "name": "org-format",
+  "version": "0.1.0",
+  "description": "Write and check Org mode document syntax."
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: 'RSS'
+  short_description: 'Discover and inspect feeds'
+  default_prompt: 'Use $rss to discover and inspect feeds.'
